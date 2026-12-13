@@ -1,10 +1,12 @@
-# EuroLeague ve EuroCup maçlarında skor farkı tahmini
+# EuroLeague ve EuroCup maçlarında skor farkı tahmini ve kazananın belirlenmesi
+
+Bu çalışma, Yapay Zeka dersinin vize projesi olarak hazırlanmıştır.
 
 [Ana program](regresyon/euroleague_eurocup_regresyon.py) · [Kaynak kodu](regresyon/kaynak/) · [Bağımlılıklar](regresyon/requirements.txt) · [Model karşılaştırması](regresyon/sonuclar/model_karsilastirma.csv) · [Maç tahminleri](regresyon/sonuclar/test_tahminleri.csv)
 
 Takımların maç öncesi istatistikleri, karşılaşmanın kaç sayı farkla biteceğini tahmin etmek için kullanılabilir mi? Bu projede EuroLeague ve EuroCup maçları üzerinde **Ridge regresyonu**, **Random Forest** ve **yapay sinir ağı (ANN)** karşılaştırılır.
 
-Modeller, A takımının maç sonu skorundan B takımının skoru çıkarılarak hesaplanan farkı tahmin eder. Örneğin **+8**, A takımının 8 sayı farkla kazanacağı, **−3** ise B takımının 3 sayı farkla kazanacağı tahminidir. Kazanan, aynı tahminin işaretinden belirlenir.
+Modeller maç sonundaki skor farkını (`score_a − score_b`) tahmin eder. Tahminin işaretine göre kazanan takımın ne sıklıkta doğru belirlendiği de ölçülür. Örneğin **+8** tahmini A takımının 8 sayı farkla, **−3** tahmini ise B takımının 3 sayı farkla kazanmasının beklendiğini gösterir.
 
 ## Veri seti
 
