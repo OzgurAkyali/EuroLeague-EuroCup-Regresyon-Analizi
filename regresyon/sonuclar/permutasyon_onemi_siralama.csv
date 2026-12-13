@@ -1,0 +1,37 @@
+model,sira,ozellik,MAE_artisi
+Ridge,1,b_atilan,0.22613174495132463
+Ridge,2,a_yenen,0.1396512440100913
+Ridge,3,b_uzun_yenen,0.13053186044182827
+Ridge,4,b_yenen,0.11798080893011523
+Ridge,5,a_atilan,0.09165015907575587
+Ridge,6,a_eski_verim,0.07699948304160258
+Ridge,7,b_eski_verim,0.0648405392063685
+Ridge,8,a_uzun_yenen,0.05641025793260409
+Ridge,9,b_uzun_atilan,0.04338935392453956
+Ridge,10,a_eski_sayi,0.008596669735386708
+Ridge,11,b_eski_sayi,-0.005979668813502616
+Ridge,12,a_uzun_atilan,-0.011735387334219048
+Random Forest,1,b_atilan,0.16496359386780354
+Random Forest,2,a_atilan,0.1061301816163935
+Random Forest,3,b_yenen,0.10029851570857722
+Random Forest,4,b_uzun_yenen,0.09785220468339391
+Random Forest,5,a_uzun_yenen,0.09092284350285233
+Random Forest,6,a_yenen,0.07408609702305956
+Random Forest,7,a_eski_verim,0.07306102373295893
+Random Forest,8,b_eski_verim,0.04881300189260471
+Random Forest,9,b_uzun_atilan,0.003982724058832098
+Random Forest,10,b_eski_sayi,-0.004410029072343789
+Random Forest,11,a_uzun_atilan,-0.0068329388181638615
+Random Forest,12,a_eski_sayi,-0.02120309677412864
+ANN,1,b_atilan,0.20215087141199906
+ANN,2,b_uzun_yenen,0.1932117867740035
+ANN,3,b_uzun_atilan,0.18291745759902003
+ANN,4,a_yenen,0.13801149193952136
+ANN,5,b_yenen,0.13369401297029906
+ANN,6,a_eski_verim,0.12483637867262742
+ANN,7,a_atilan,0.12382807541170185
+ANN,8,a_uzun_yenen,0.08565275536420197
+ANN,9,a_uzun_atilan,0.04464490174240474
+ANN,10,b_eski_sayi,0.04161832020417661
+ANN,11,b_eski_verim,0.03753869214567338
+ANN,12,a_eski_sayi,0.01587496855373028
