@@ -1,6 +1,6 @@
 # EuroLeague ve EuroCup Maçlarında Skor Farkının Regresyon Modelleriyle Tahmini
 
-## Bu çalışma, Yapay Zeka dersinin vize projesi olarak hazırlanmıştır.
+### Bu çalışma, Yapay Zeka dersinin vize projesi olarak hazırlanmıştır.
 
 Takımların maç öncesi istatistikleri, karşılaşmanın kaç sayı farkla biteceğini tahmin etmek için kullanılabilir mi? Bu projede EuroLeague ve EuroCup maçları üzerinde **Ridge regresyonu**, **Random Forest** ve **yapay sinir ağı (ANN)** karşılaştırılır.
 
